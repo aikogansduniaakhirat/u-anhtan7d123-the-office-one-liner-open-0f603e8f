@@ -1,0 +1,11 @@
+{
+  "name": "u-anhtan7d123-the-office-one-liner-open-0f603e8f",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line to /output/entry.txt: one tight office-life joke, 280 chars max.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
